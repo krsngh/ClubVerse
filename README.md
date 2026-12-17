@@ -77,7 +77,7 @@ VitXCC-new/
 
 All club-related content is currently stored in:
 
-[`src/data/clubs.js`](/Users/paritosh/Desktop/project%20webdev/VitXCC-new/src/data/clubs.js)
+[`src/data/clubs.js`](src/data/clubs.js)
 
 Each club object includes:
 
@@ -167,8 +167,8 @@ The website currently uses two main routes:
 
 The project uses custom CSS without a UI framework. Main styling lives in:
 
-- [src/App.css](/Users/paritosh/Desktop/project%20webdev/VitXCC-new/src/App.css)
-- [src/index.css](/Users/paritosh/Desktop/project%20webdev/VitXCC-new/src/index.css)
+- [src/App.css](src/App.css)
+- [src/index.css](src/index.css)
 
 The current design includes:
 
@@ -181,19 +181,19 @@ The current design includes:
 
 Club logos are stored locally under:
 
-[`src/assets/clubs`](/Users/paritosh/Desktop/project%20webdev/VitXCC-new/src/assets/clubs)
+[`src/assets/clubs`](src/assets/clubs)
 
 The main VIT logo used in branding is stored at:
 
-[`src/assets/vit-logo.png`](/Users/paritosh/Desktop/project%20webdev/VitXCC-new/src/assets/vit-logo.png)
+[`src/assets/vit-logo.png`](src/assets/vit-logo.png)
 
 ## Customization
 
 To add or update clubs:
 
-1. Open [src/data/clubs.js](/Users/paritosh/Desktop/project%20webdev/VitXCC-new/src/data/clubs.js)
+1. Open [src/data/clubs.js](src/data/clubs.js)
 2. Edit the relevant club object
-3. Update the logo inside [`src/assets/clubs`](/Users/paritosh/Desktop/project%20webdev/VitXCC-new/src/assets/clubs) if needed
+3. Update the logo inside [`src/assets/clubs`](src/assets/clubs) if needed
 4. Save the file and refresh the browser
 
 ## Suggested Future Improvements
