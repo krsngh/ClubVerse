@@ -56,6 +56,7 @@ function Home({ activeCategory, setActiveCategory, search, setSearch }) {
         <input
           type="text"
           placeholder="SEARCH CLUBS..."
+          aria-label="Search clubs"
           className="search-bar"
           value={search}
           onChange={(e) => setSearch(e.target.value)}
@@ -65,7 +66,9 @@ function Home({ activeCategory, setActiveCategory, search, setSearch }) {
           {['all','tech','cultural','arts','ngo'].map(cat => (
             <button
               key={cat}
+              type="button"
               className={`category-btn ${activeCategory === cat ? 'active' : ''}`}
+              aria-pressed={activeCategory === cat}
               onClick={() => setActiveCategory(cat)}
             >
               {cat.toUpperCase()}
