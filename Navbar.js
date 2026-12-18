@@ -39,7 +39,13 @@ function Navbar() {
         </span>
       </button>
       
-      <button className="hamburger" type="button" onClick={() => setIsOpen(!isOpen)}>
+      <button
+        className="hamburger"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded={isOpen}
+        onClick={() => setIsOpen(!isOpen)}
+      >
         <FontAwesomeIcon icon={faBars} />
       </button>
 
